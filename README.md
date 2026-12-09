@@ -1,2 +1,2 @@
 # build-to-learn
-Mini-projetos para aprender dados na prática, uma ferramenta de cada vez. 🎲
+Small, focused projects where I learn data tools by building, one or two tools at a time.. 🎲
